@@ -476,56 +476,56 @@
     </div>
 
     <div class="team-modal-backdrop" id="teamModal" aria-hidden="true">
-    <div class="team-modal-box" role="dialog" aria-modal="true" aria-labelledby="teamModalTitle">
-        <div class="team-modal-header">
-            <div>
-                <span class="team-modal-tag">PAULVANTE Team</span>
-                <h3 id="teamModalTitle">OUR AGRICULTURAL TEAM (4)</h3>
+        <div class="team-modal-box" role="dialog" aria-modal="true" aria-labelledby="teamModalTitle">
+            <div class="team-modal-header">
+                <div>
+                    <span class="team-modal-tag">PAULVANTE Team</span>
+                    <h3 id="teamModalTitle">OUR AGRICULTURAL TEAM (4)</h3>
+                </div>
+                <button type="button" class="team-modal-close" id="closeTeamModal" aria-label="Close team modal">
+                    ✕
+                </button>
             </div>
-            <button type="button" class="team-modal-close" id="closeTeamModal" aria-label="Close team modal">
-                ✕
-            </button>
-        </div>
 
-        <p class="team-modal-intro">
-            Meet our 4 core specialists leading sustainable farming, irrigation, soil care, and community support across Kralanh and Siem Reap.
-        </p>
+            <p class="team-modal-intro">
+                Meet our 4 core specialists leading sustainable farming, irrigation, soil care, and community support across Kralanh and Siem Reap.
+            </p>
 
-        <div class="team-modal-grid">
-            <article class="modal-team-card">
-                <img src="team-1.jpg" alt="Sokha Vann">
-                <span class="modal-team-role">Lead Agronomist</span>
-                <h4>Sokha Vann</h4>
-                <p>Guides seasonal rice cultivation, crop rotation, and clean field standards.</p>
-            </article>
+            <div class="team-modal-grid">
+                <article class="modal-team-card">
+                    <img src="team-1.jpg" alt="Sokha Vann">
+                    <span class="modal-team-role">Lead Agronomist</span>
+                    <h4>Sokha Vann</h4>
+                    <p>Guides seasonal rice cultivation, crop rotation, and clean field standards.</p>
+                </article>
 
-            <article class="modal-team-card">
-                <img src="team-2.jpg" alt="Dara Chan">
-                <span class="modal-team-role">Irrigation Specialist</span>
-                <h4>Dara Chan</h4>
-                <p>Manages drip irrigation lines, water conservation, and moisture monitoring.</p>
-            </article>
+                <article class="modal-team-card">
+                    <img src="team-2.jpg" alt="Dara Chan">
+                    <span class="modal-team-role">Irrigation Specialist</span>
+                    <h4>Dara Chan</h4>
+                    <p>Manages drip irrigation lines, water conservation, and moisture monitoring.</p>
+                </article>
 
-            <article class="modal-team-card">
-                <img src="team-3.jpg" alt="Bopha Keo">
-                <span class="modal-team-role">Soil &amp; Compost Lead</span>
-                <h4>Bopha Keo</h4>
-                <p>Develops organic farm compost and soil fertility plans for partner plots.</p>
-            </article>
+                <article class="modal-team-card">
+                    <img src="team-3.jpg" alt="Bopha Keo">
+                    <span class="modal-team-role">Soil &amp; Compost Lead</span>
+                    <h4>Bopha Keo</h4>
+                    <p>Develops organic farm compost and soil fertility plans for partner plots.</p>
+                </article>
 
-            <article class="modal-team-card">
-                <img src="team-4.jpg" alt="Rithy Meas">
-                <span class="modal-team-role">Farmer &amp; Harvest Coordinator</span>
-                <h4>Rithy Meas</h4>
-                <p>Supports local growers with training workshops and post-harvest grain quality.</p>
-            </article>
-        </div>
+                <article class="modal-team-card">
+                    <img src="team-4.jpg" alt="Rithy Meas">
+                    <span class="modal-team-role">Farmer &amp; Harvest Coordinator</span>
+                    <h4>Rithy Meas</h4>
+                    <p>Supports local growers with training workshops and post-harvest grain quality.</p>
+                </article>
+            </div>
 
-        <div class="team-modal-footer">
-            <a href="#contact" class="btn-primary" id="teamContactBtn">Contact Our Team ↗</a>
+            <div class="team-modal-footer">
+                <a href="#contact" class="btn-primary" id="teamContactBtn">Contact Our Team ↗</a>
+            </div>
         </div>
     </div>
-</div>
 
     <script>
         const openFarmsBtn = document.getElementById("openFarmsModal");
@@ -605,13 +605,6 @@
             });
         }
 
-        document.addEventListener("keydown", function (event) {
-            if (event.key === "Escape") {
-                setMenuState(false);
-                closeModal();
-            }
-        });
-
         const openTeamBtn = document.getElementById("openTeamModal");
         const closeTeamBtn = document.getElementById("closeTeamModal");
         const teamModal = document.getElementById("teamModal");
@@ -657,10 +650,88 @@
 
         document.addEventListener("keydown", function (event) {
             if (event.key === "Escape") {
+                setMenuState(false);
+                closeModal();
                 closeTeamModal();
             }
         });
 
+        const contactForm = document.querySelector(".contact-form");
+        if (contactForm) {
+            let contactStatus = contactForm.querySelector(".form-feedback");
+            if (!contactStatus) {
+                contactStatus = document.createElement("p");
+                contactStatus.className = "form-feedback";
+                contactStatus.setAttribute("role", "status");
+                contactStatus.setAttribute("aria-live", "polite");
+                contactForm.appendChild(contactStatus);
+            }
+
+            contactForm.addEventListener("submit", function (event) {
+                event.preventDefault();
+
+                const fullNameInput = contactForm.querySelector("#full-name");
+                const emailInput = contactForm.querySelector("#email-address");
+                const topicSelect = contactForm.querySelector("#inquiry-type");
+                const messageInput = contactForm.querySelector("#message");
+
+                const fullName = fullNameInput ? fullNameInput.value.trim() : "";
+                const email = emailInput ? emailInput.value.trim() : "";
+                const topicLabel = topicSelect && topicSelect.selectedOptions[0]
+                    ? topicSelect.selectedOptions[0].textContent.trim()
+                    : "General Inquiry";
+                const message = messageInput ? messageInput.value.trim() : "";
+
+                if (!fullName || !email || !message) {
+                    contactStatus.className = "form-feedback is-error";
+                    contactStatus.textContent = "សូមបំពេញ ឈ្មោះ អ៊ីមែល និងសារ ឱ្យបានគ្រប់គ្រាន់ជាមុនសិន។";
+                    return;
+                }
+
+                contactStatus.className = "form-feedback is-success";
+                contactStatus.textContent =
+                    "អរគុណ " + fullName + "! សាររបស់អ្នក (" + topicLabel + ") ត្រូវបានទទួលរួចរាល់។ យើងនឹងឆ្លើយតបទៅ " + email + " ឆាប់ៗនេះ។";
+
+                contactForm.reset();
+            });
+        }
+
+        const newsletterForm = document.querySelector(".newsletter-form");
+        if (newsletterForm) {
+            const footerNewsletterBox = newsletterForm.closest(".footer-newsletter") || newsletterForm.parentElement;
+            let newsletterStatus = footerNewsletterBox
+                ? footerNewsletterBox.querySelector(".newsletter-feedback")
+                : null;
+
+            if (!newsletterStatus && footerNewsletterBox) {
+                newsletterStatus = document.createElement("p");
+                newsletterStatus.className = "newsletter-feedback";
+                newsletterStatus.setAttribute("role", "status");
+                newsletterStatus.setAttribute("aria-live", "polite");
+                footerNewsletterBox.appendChild(newsletterStatus);
+            }
+
+            newsletterForm.addEventListener("submit", function (event) {
+                event.preventDefault();
+
+                const emailInput = newsletterForm.querySelector('input[type="email"]');
+                const subscriberEmail = emailInput ? emailInput.value.trim() : "";
+
+                if (!newsletterStatus) return;
+
+                if (!subscriberEmail) {
+                    newsletterStatus.className = "newsletter-feedback is-error";
+                    newsletterStatus.textContent = "សូមបញ្ចូលអាសយដ្ឋានអ៊ីមែលត្រឹមត្រូវ។";
+                    return;
+                }
+
+                newsletterStatus.className = "newsletter-feedback is-success";
+                newsletterStatus.textContent =
+                    "បានចុះឈ្មោះទទួលព័ត៌មានរដូវកាល PAULVANTE សម្រាប់ " + subscriberEmail + " ដោយជោគជ័យ!";
+
+                newsletterForm.reset();
+            });
+        }
     </script>
 </body>
 </html>
