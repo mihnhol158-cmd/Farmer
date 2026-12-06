@@ -17,6 +17,7 @@
                     <a class="nav__link" href="#about">About</a>
                     <a class="nav__link" href="#products">Products</a>
                     <a class="nav__link" href="#sustainability">Sustainability</a>
+                    <a class="nav__link" href="#team" id="openTeamModal">Team</a>
                     <a class="nav__link" href="#blog">Blog</a>
                     <a class="nav__link nav__link--mobile-contact" href="#contact">Contact Us ↗</a>
                 </nav>
@@ -474,6 +475,58 @@
         </div>
     </div>
 
+    <div class="team-modal-backdrop" id="teamModal" aria-hidden="true">
+    <div class="team-modal-box" role="dialog" aria-modal="true" aria-labelledby="teamModalTitle">
+        <div class="team-modal-header">
+            <div>
+                <span class="team-modal-tag">PAULVANTE Team</span>
+                <h3 id="teamModalTitle">OUR AGRICULTURAL TEAM (4)</h3>
+            </div>
+            <button type="button" class="team-modal-close" id="closeTeamModal" aria-label="Close team modal">
+                ✕
+            </button>
+        </div>
+
+        <p class="team-modal-intro">
+            Meet our 4 core specialists leading sustainable farming, irrigation, soil care, and community support across Kralanh and Siem Reap.
+        </p>
+
+        <div class="team-modal-grid">
+            <article class="modal-team-card">
+                <img src="team-1.jpg" alt="Sokha Vann">
+                <span class="modal-team-role">Lead Agronomist</span>
+                <h4>Sokha Vann</h4>
+                <p>Guides seasonal rice cultivation, crop rotation, and clean field standards.</p>
+            </article>
+
+            <article class="modal-team-card">
+                <img src="team-2.jpg" alt="Dara Chan">
+                <span class="modal-team-role">Irrigation Specialist</span>
+                <h4>Dara Chan</h4>
+                <p>Manages drip irrigation lines, water conservation, and moisture monitoring.</p>
+            </article>
+
+            <article class="modal-team-card">
+                <img src="team-3.jpg" alt="Bopha Keo">
+                <span class="modal-team-role">Soil &amp; Compost Lead</span>
+                <h4>Bopha Keo</h4>
+                <p>Develops organic farm compost and soil fertility plans for partner plots.</p>
+            </article>
+
+            <article class="modal-team-card">
+                <img src="team-4.jpg" alt="Rithy Meas">
+                <span class="modal-team-role">Farmer &amp; Harvest Coordinator</span>
+                <h4>Rithy Meas</h4>
+                <p>Supports local growers with training workshops and post-harvest grain quality.</p>
+            </article>
+        </div>
+
+        <div class="team-modal-footer">
+            <a href="#contact" class="btn-primary" id="teamContactBtn">Contact Our Team ↗</a>
+        </div>
+    </div>
+</div>
+
     <script>
         const openFarmsBtn = document.getElementById("openFarmsModal");
         const closeFarmsBtn = document.getElementById("closeFarmsModal");
@@ -558,6 +611,56 @@
                 closeModal();
             }
         });
+
+        const openTeamBtn = document.getElementById("openTeamModal");
+        const closeTeamBtn = document.getElementById("closeTeamModal");
+        const teamModal = document.getElementById("teamModal");
+        const teamContactBtn = document.getElementById("teamContactBtn");
+
+        function openTeamModal() {
+            if (!teamModal) return;
+            teamModal.classList.add("is-open");
+            teamModal.setAttribute("aria-hidden", "false");
+            document.body.style.overflow = "hidden";
+        }
+
+        function closeTeamModal() {
+            if (!teamModal) return;
+            teamModal.classList.remove("is-open");
+            teamModal.setAttribute("aria-hidden", "true");
+            document.body.style.overflow = "";
+        }
+
+        if (openTeamBtn) {
+            openTeamBtn.addEventListener("click", function (event) {
+                event.preventDefault();
+                setMenuState(false);
+                openTeamModal();
+            });
+        }
+
+        if (closeTeamBtn) {
+            closeTeamBtn.addEventListener("click", closeTeamModal);
+        }
+
+        if (teamModal) {
+            teamModal.addEventListener("click", function (event) {
+                if (event.target === teamModal) {
+                    closeTeamModal();
+                }
+            });
+        }
+
+        if (teamContactBtn) {
+            teamContactBtn.addEventListener("click", closeTeamModal);
+        }
+
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape") {
+                closeTeamModal();
+            }
+        });
+
     </script>
 </body>
 </html>

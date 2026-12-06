@@ -1290,3 +1290,153 @@ html {
         line-height: 1.7;
     }
 }
+
+/* ================= TEAM MODAL (4 MEMBERS) ================= */
+.team-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(11, 46, 19, 0.78);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 9999;
+}
+
+.team-modal-backdrop.is-open {
+    display: flex;
+}
+
+.team-modal-box {
+    background-color: #ffffff;
+    color: #111111;
+    width: 100%;
+    max-width: 1040px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
+    animation: modalFadeIn 0.22s ease;
+}
+
+.team-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.team-modal-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    background-color: rgba(183, 243, 56, 0.55);
+    color: #104e06;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 8px;
+}
+
+.team-modal-header h3 {
+    font-size: 26px;
+    color: #0b2e13;
+    margin: 0;
+}
+
+.team-modal-close {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid #d5dfd2;
+    background-color: #f4f7f2;
+    color: #0b2e13;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.team-modal-close:hover {
+    background-color: #104e06;
+    color: #b7f338;
+}
+
+.team-modal-intro {
+    font-size: 14px;
+    color: #4e5950;
+    margin-bottom: 22px;
+}
+
+.team-modal-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.modal-team-card {
+    background-color: #f8faf7;
+    border: 1px solid #e2e8e0;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-team-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+}
+
+.modal-team-role {
+    margin: 14px 14px 4px;
+    align-self: flex-start;
+    background-color: #104e06;
+    color: #b7f338;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.modal-team-card h4 {
+    padding: 0 14px;
+    font-size: 17px;
+    color: #0b2e13;
+    margin: 4px 0 6px;
+}
+
+.modal-team-card p {
+    padding: 0 14px 16px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #3f4a41;
+    margin: 0;
+}
+
+.team-modal-footer {
+    margin-top: 22px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+@media (max-width: 960px) {
+    .team-modal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .team-modal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-modal-box {
+        padding: 20px;
+    }
+}
