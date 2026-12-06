@@ -8,35 +8,41 @@
 </head>
 <body>
     <header class="header">
-        <div class="header__container">
-            <div class="header__inner">
-                <div class="header__logo">PAULVANTE</div>
-                <nav class="nav">
-                    <a class="nav__link active" href="#">Home</a>
-                    <a class="nav__link" href="#about">About</a>
-                    <a class="nav__link" href="#products">Products</a>
-                    <a class="nav__link" href="#sustainability">Sustainability</a>
-                    <a class="nav__link" href="#blog">Blog</a>
-                </nav>
-                <div class="contact_us">
-                    <a class="btn-contact" href="#contact">Contact Us ↗</a>
-                </div>
+    <div class="header__container">
+        <div class="header__inner">
+            <div class="header__logo">PAULVANTE</div>
+
+            <nav class="nav" id="mainNav">
+                <a class="nav__link active" href="#">Home</a>
+                <a class="nav__link" href="#about">About</a>
+                <a class="nav__link" href="#products">Products</a>
+                <a class="nav__link" href="#sustainability">Sustainability</a>
+                <a class="nav__link" href="#blog">Blog</a>
+                <a class="nav__link nav__link--mobile-contact" href="#contact">Contact Us ↗</a>
+            </nav>
+
+            <div class="contact_us">
+                <a class="btn-contact" href="#contact">Contact Us ↗</a>
             </div>
 
-            <div class="hero-content">
-                <span class="badge">Sustaining Earth</span>
-                <h1>Grow the Future with<br>Sustainable Agriculture</h1>
-                <p>
-                    We empower farmers with eco-friendly methods, modern tools, and a shared
-                    mission to nourish the planet, naturally and responsibly.
-                </p>
-                <button type="button" class="btn-primary" id="openFarmsModal"​ style="cursor: pointer; border: none;">
-                    Explore Our Farms ↗
-                </button>
-            </div>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">
+                ☰
+            </button>
         </div>
-    </header>
 
+        <div class="hero-content">
+            <span class="badge">Sustaining Earth</span>
+            <h1>Grow the Future with<br>Sustainable Agriculture</h1>
+            <p>
+                We empower farmers with eco-friendly methods, modern tools, and a shared
+                mission to nourish the planet, naturally and responsibly.
+            </p>
+            <button type="button" class="btn-primary" id="openFarmsModal" style="cursor: pointer; border: none;">
+                Explore Our Farms ↗
+            </button>
+        </div>
+    </div>
+</header>
     <section class="section" id="about">
         <div class="wrapper">
             <!-- ផ្នែកអក្សរខាងលើ -->
@@ -601,5 +607,6 @@
         link.addEventListener("click", closeModal);
     });
 </script>
+<script src="main.js"></script>
 </body>
 </html>
