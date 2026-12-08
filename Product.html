@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PAULVANTE - កសិកម្មនិរន្តរភាព នៅសៀមរាប កម្ពុជា / Sustainable agriculture in Siem Reap, Cambodia">
+    <meta name="keywords" content="PAULVANTE, sustainable agriculture, organic rice, Siem Reap, Kralanh, Cambodia, កសិកម្ម, ស្រូវ">
+    <meta name="author" content="PAULVANTE">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#104e06">
+    <!-- ប្តូរ https://www.example.com ទៅជា domain ពិតរបស់អ្នក -->
+    <link rel="canonical" href="https://www.example.com/">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23104e06'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle'%3E%F0%9F%8C%BE%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph (Facebook, Telegram) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="PAULVANTE">
+    <meta property="og:title" content="PAULVANTE - Sustainable Agriculture">
+    <meta property="og:description" content="Eco-friendly farming, organic products, and community support in Siem Reap, Cambodia.">
+    <meta property="og:url" content="https://www.example.com/">
+    <meta property="og:image" content="https://www.example.com/farmer.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="km_KH">
+
+    <!-- Twitter card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PAULVANTE - Sustainable Agriculture">
+    <meta name="twitter:description" content="Eco-friendly farming, organic products, and community support in Siem Reap, Cambodia.">
+    <meta name="twitter:image" content="https://www.example.com/farmer.jpg">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "PAULVANTE",
+        "url": "https://www.example.com/",
+        "logo": "https://www.example.com/farmer.jpg",
+        "email": "contact@paulvante.com",
+        "telephone": "+855 12 345 678",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Siem Reap",
+            "addressCountry": "KH"
+        }
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>PAULVANTE - Sustainable Agriculture</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="header__inner">
+                <div class="header__logo">PAULVANTE</div>
+
+                <nav class="nav" id="mainNav">
+                    <a class="nav__link active" href="#">Home</a>
+                    <a class="nav__link" href="#about">About</a>
+                    <a class="nav__link" href="#products">Products</a>
+                    <a class="nav__link" href="#sustainability">Sustainability</a>
+                    <a class="nav__link" href="#team" id="openTeamModal">Team</a>
+                    <a class="nav__link" href="#blog">Blog</a>
+                    <a class="nav__link nav__link--mobile-contact" href="#contact">Contact Us ↗</a>
+                </nav>
+
+                <div class="contact_us">
+                    <a class="btn-contact" href="#contact">Contact Us ↗</a>
+                </div>
+
+                <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Toggle navigation">
+                    ☰
+                </button>
+            </div>
+
+            <div class="hero-content">
+                <span class="badge">Sustaining Earth</span>
+                <h1>Grow the Future with<br>Sustainable Agriculture</h1>
+                <p>
+                    We empower farmers with eco-friendly methods, modern tools, and a shared
+                    mission to nourish the planet, naturally and responsibly.
+                </p>
+                <button type="button" class="btn-primary" id="openFarmsModal">
+                    Explore Our Farms ↗
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="section" id="about">
+        <div class="wrapper">
+            <div class="text-content">
+                <h2>INNOVATING THE FUTURE OF AGRICULTURE</h2>
+                <p>Discover our cutting-edge solutions for a more sustainable future.</p>
+            </div>
+
+            <div class="grid-container">
+                <div class="grid-item">
+                    <img class="grid1__img" src="unnamed.jpg" alt="Farmer working in the field" loading="lazy">
+                </div>
+
+                <div class="grid-item">
+                    <img class="grid1__img" src="farmer2.jpg" alt="Farmer harvesting crops" loading="lazy">
+                </div>
+
+                <div class="customer">
+                    <div class="stat-item">
+                        <h1>100%</h1>
+                        <h2>Customer Satisfaction</h2>
+                        <p>We are committed to providing exceptional service</p>
+                    </div>
+
+                    <div class="stat-item">
+                        <h1>20+</h1>
+                        <h2>Years of Excellence</h2>
+                        <p>Dedicated to excellence in everything we do.</p>
+                    </div>
+
+                    <div class="stat-item">
+                        <h1>250+</h1>
+                        <h2>Hectares Cultivated</h2>
+                        <p>Supporting sustainable rice and crop production across communities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-section" id="video">
+        <div class="video-wrapper">
+            <div class="video-header">
+                <span class="video-tag">Watch Our Story</span>
+                <h2>SEE HOW WE GROW<br>THE FUTURE OF FARMING</h2>
+                <p>
+                    A short look inside our fields, from planting and smart irrigation to harvest day.
+                </p>
+            </div>
+
+            <div class="video-frame" id="videoFrame" data-youtube-id="kOS5RRrIyXc">
+                <img class="video-thumb"
+                     src="https://i.ytimg.com/vi/kOS5RRrIyXc/maxresdefault.jpg"
+                     onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/kOS5RRrIyXc/hqdefault.jpg';"
+                     alt="PAULVANTE video thumbnail" loading="lazy">
+                <button type="button" class="video-play-btn" id="videoPlayBtn" aria-label="Play video">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 5v14l11-7z" />
+                    </svg>
+                </button>
+            </div>
+            <p class="video-link">
+                <a href="https://youtu.be/kOS5RRrIyXc" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+            </p>
+        </div>
+    </section>
+
+    <section class="tech-section" id="harvest-guide">
+        <div class="tech-wrapper">
+            <div class="tech-header">
+                <h2>កសិកម្មប្រពៃណី ផ្សារភ្ជាប់នឹង<br>ការអភិវឌ្ឍប្រកបដោយនិរន្តរភាព</h2>
+                <p>
+                    រួមបញ្ចូលបទពិសោធន៍កសិកម្មជាមួយវិធីសាស្ត្រនិរន្តរភាព ដើម្បីចិញ្ចឹមសហគមន៍ និងថែរក្សាដីស្រែឱ្យគង់វង្ស។
+                </p>
+            </div>
+
+            <div class="tech-grid">
+                <article class="tech-card">
+                    <img src="farmer3.jpg" alt="ការដាំដុះស្រូវតាមរដូវកាល" loading="lazy">
+                    <h3>ការដាំដុះស្រូវតាមរដូវកាលលើវាលស្រែមាស</h3>
+                    <p>
+                        ធ្វើកសិកម្មស្របតាមរដូវកាល និងធម្មជាតិ ដើម្បីទទួលបានផលស្រូវល្អ និងធានាសន្តិសុខស្បៀងសម្រាប់សហគមន៍។
+                    </p>
+                </article>
+
+                <article class="tech-card">
+                    <img src="farmer7.jpg" alt="ការប្រមូលផល និងរក្សាគុណភាពស្រូវ" loading="lazy">
+                    <h3>ការប្រមូលផលទាន់ពេល និងការរក្សាគុណភាព</h3>
+                    <p>
+                        ការប្រមូលផល និងថែទាំគ្រាប់ស្រូវដោយប្រុងប្រយ័ត្ន ជួយកាត់បន្ថយការបាត់បង់ក្រោយប្រមូលផល និងបង្កើនគុណភាព។
+                    </p>
+                </article>
+
+                <article class="tech-card">
+                    <img src="farmer5.jpg" alt="ការថែរក្សាជម្រាលភ្នំ និងវាលស្រែ" loading="lazy">
+                    <h3>ការថែរក្សាដីស្រែ និងបរិស្ថានតំបន់ភ្នំ</h3>
+                    <p>
+                        ការប្រើប្រាស់ដីដោយមានតុល្យភាព ជួយរក្សាសំណើមដី ជីវៈចម្រុះ និងបរិស្ថានធម្មជាតិឱ្យនៅស្រស់បំព្រង។
+                    </p>
+                </article>
+
+                <article class="tech-card">
+                    <img src="farmer6.jpg" alt="ជីវភាពកសិករ និងសហគមន៍ជនបទ" loading="lazy">
+                    <h3>ជីវភាពកសិកម្មជនបទ និងសហគមន៍រឹងមាំ</h3>
+                    <p>
+                        គាំទ្រគ្រួសារកសិករនៅជនបទ តាមរយៈការធ្វើកសិកម្មដែលលើកកម្ពស់ជីវភាព និងគោរពធម្មជាតិ។
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="products-section" id="products">
+        <div class="products-wrapper">
+            <div class="products-header">
+                <div>
+                    <span class="products-tag">Our Products</span>
+                    <h2>NATURAL &amp; SUSTAINABLE<br>FARM PRODUCTS</h2>
+                </div>
+                <p>
+                    Freshly harvested crops and eco-friendly agricultural goods grown with care
+                    for quality, health, and sustainability.
+                </p>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="products1.jpg" alt="Jasmine &amp; Organic Rice" loading="lazy">
+                    <div class="product-body">
+                        <span class="product-category">Grains</span>
+                        <h3>Organic Jasmine Rice</h3>
+                        <p>Aromatic, naturally grown rice harvested at peak maturity for everyday meals.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$18.00 / 10kg</span>
+                            <a href="#contact" class="product-btn">Order ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="products2.jpg" alt="Fresh Leafy Vegetables" loading="lazy">
+                    <div class="product-body">
+                        <span class="product-category">Fresh Produce</span>
+                        <h3>Farm-Fresh Greens</h3>
+                        <p>Crisp leafy greens cultivated without harsh chemicals for clean daily nutrition.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$6.50 / box</span>
+                            <a href="#contact" class="product-btn">Order ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="products3.jpg" alt="Heirloom Seeds &amp; Compost" loading="lazy">
+                    <div class="product-body">
+                        <span class="product-category">Farm Supplies</span>
+                        <h3>Organic Soil &amp; Seeds</h3>
+                        <p>Nutrient-rich compost and selected seeds to support healthy home and farm gardens.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$12.00 / pack</span>
+                            <a href="#contact" class="product-btn">Order ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="products4.jpg" alt="Kralanh Heirloom Red Rice" loading="lazy">
+                    <div class="product-body">
+                        <span class="product-category">Grains</span>
+                        <h3>Kralanh Heirloom Red Rice</h3>
+                        <p>Whole-grain red rice from Kralanh paddies with rich fiber and nutty aroma.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$16.00 / 10kg</span>
+                            <a href="#contact" class="product-btn">Order ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="products5.jpg" alt="Natural Farm Compost" loading="lazy">
+                    <div class="product-body">
+                        <span class="product-category">Soil &amp; Compost</span>
+                        <h3>Natural Farm Compost</h3>
+                        <p>Slow-cured organic compost that improves moisture retention and soil microbes.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$9.50 / bag</span>
+                            <a href="#contact" class="product-btn">Order ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="products6.jpg" alt="Organic Potting Soil Blend" loading="lazy">
+                    <div class="product-body">
+                        <span class="product-category">Farm Supplies</span>
+                        <h3>Organic Potting Soil Blend</h3>
+                        <p>Balanced potting mix tailored for seedlings, herbs, and container vegetables.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$8.00 / bag</span>
+                            <a href="#contact" class="product-btn">Order ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sustainability-section" id="sustainability">
+        <div class="wrapper">
+            <div class="sustainability-content">
+                <span class="section-tag">Our Commitment</span>
+                <h2>CULTIVATING A GREENER FUTURE</h2>
+                <p>
+                    At PAULVANTE, sustainability is not just a practice; it is the foundation of our mission.
+                    We integrate smart technology with time-honored ecological principles to nourish the planet,
+                    support farming communities, and preserve the land for generations to come.
+                </p>
+
+                <div class="sustainability-highlights">
+                    <div class="highlight-item">
+                        <div class="icon-circle" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                            </svg>
+                        </div>
+                        <h3>ECO-FRIENDLY FARMING</h3>
+                        <p>Reducing water usage and chemical inputs through precision agriculture.</p>
+                    </div>
+
+                    <div class="highlight-item">
+                        <div class="icon-circle" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </div>
+                        <h3>COMMUNITY SUPPORT</h3>
+                        <p>Empowering local farmers with fair wages and advanced training.</p>
+                    </div>
+
+                    <div class="highlight-item">
+                        <div class="icon-circle" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                                <path d="M2 12h20" />
+                            </svg>
+                        </div>
+                        <h3>BIODIVERSITY &amp; SOIL</h3>
+                        <p>Restoring soil health and protecting surrounding ecosystems.</p>
+                    </div>
+                </div>
+
+                <a href="#contact" class="btn-primary">Learn About Our Impact ↗</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-section" id="blog">
+        <div class="blog-wrapper">
+            <div class="blog-header">
+                <div>
+                    <span class="blog-tag">Latest Insights</span>
+                    <h2>STORIES &amp; NEWS FROM<br>THE FIELD</h2>
+                </div>
+                <a href="#contact" class="blog-all-btn">View All Articles ↗</a>
+            </div>
+
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-img-box">
+                        <img src="rice-morning.jpg" alt="Seasonal Rice Cultivation in Golden Fields" loading="lazy">
+                        <span class="blog-category">Rice &amp; Field</span>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span>December 06, 2026</span>
+                            <span>•</span>
+                            <span>4 min read</span>
+                        </div>
+                        <h3>Seasonal Rice Cultivation in Golden Fields</h3>
+                        <p>
+                            Working in harmony with natural seasons and sunlight to grow resilient staple
+                            crops that sustain local food security.
+                        </p>
+                        <a href="#harvest-guide" class="blog-read-link">Read Article →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-img-box">
+                        <img src="farm-sunset-aerial.jpg" alt="Smart Irrigation and Biodiversity" loading="lazy">
+                        <span class="blog-category">Sustainability</span>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span>November 28, 2026</span>
+                            <span>•</span>
+                            <span>5 min read</span>
+                        </div>
+                        <h3>Smart Irrigation &amp; Ecosystem Balance at Sunset</h3>
+                        <p>
+                            How precision drip lines, drone monitoring, and protective tree buffers
+                            work together to keep farmland productive and healthy.
+                        </p>
+                        <a href="#sustainability" class="blog-read-link">Read Article →</a>
+                    </div>
+                </article>
+
+                <article class="blog-card">
+                    <div class="blog-img-box">
+                        <img src="harvest-rice.jpg" alt="Careful Harvest and Post-Harvest Quality" loading="lazy">
+                        <span class="blog-category">Harvest Guide</span>
+                    </div>
+                    <div class="blog-body">
+                        <div class="blog-meta">
+                            <span>November 15, 2026</span>
+                            <span>•</span>
+                            <span>3 min read</span>
+                        </div>
+                        <h3>Careful Harvest and Post-Harvest Quality</h3>
+                        <p>
+                            Timely harvesting and careful grain handling help preserve crop quality,
+                            reduce post-harvest loss, and reward farmers' hard work.
+                        </p>
+                        <a href="#harvest-guide" class="blog-read-link">Read Article →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <span class="contact-tag">Contact Us ↗</span>
+                <h2>LET'S GROW TOGETHER<br>WITH PAULVANTE</h2>
+                <p>
+                    Have questions about our organic harvests, sustainable farming practices,
+                    or wholesale and partnership opportunities? Reach out to our team directly.
+                </p>
+
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span class="contact-label">Location</span>
+                        <p>Siem Reap, Cambodia</p>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Email</span>
+                        <p>contact@paulvante.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-label">Phone</span>
+                        <p>+855 12 345 678</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" name="full_name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email-address">Email Address</label>
+                        <input type="email" id="email-address" name="email" placeholder="you@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="inquiry-type">Topic</label>
+                    <select id="inquiry-type" name="topic">
+                        <option value="products">Products &amp; Wholesale</option>
+                        <option value="sustainability">Sustainability &amp; Partnerships</option>
+                        <option value="harvest">Harvest &amp; Farming Inquiries</option>
+                        <option value="general">General Question</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us how we can help..." required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit-btn">Send Message ↗</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-wrapper">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">PAULVANTE</a>
+                    <p>
+                        Smart, sustainable agriculture rooted in care for the soil,
+                        empowering local farming communities, and delivering fresh quality harvests.
+                    </p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Telegram" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#sustainability">Sustainability</a></li>
+                        <li><a href="#harvest-guide">Harvest Guide</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Our Produce</h4>
+                    <ul>
+                        <li><a href="#products">Organic Vegetables</a></li>
+                        <li><a href="#products">Jasmine Rice</a></li>
+                        <li><a href="#products">Natural Compost</a></li>
+                        <li><a href="#products">Potting Soil</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe for seasonal harvest updates and sustainable farming tips.</p>
+                    <form class="newsletter-form" action="#" method="post">
+                        <input type="email" placeholder="Enter your email" aria-label="Email address" required>
+                        <button type="submit">Join ↗</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 PAULVANTE Agriculture. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="farm-modal-backdrop" id="farmsModal" aria-hidden="true">
+        <div class="farm-modal-box" role="dialog" aria-modal="true" aria-labelledby="farmsModalTitle">
+            <div class="farm-modal-header">
+                <div>
+                    <span class="farm-modal-tag">PAULVANTE Farms</span>
+                    <h3 id="farmsModalTitle">EXPLORE OUR FARMS</h3>
+                </div>
+                <button type="button" class="farm-modal-close" id="closeFarmsModal" aria-label="Close modal">
+                    ✕
+                </button>
+            </div>
+
+            <p class="farm-modal-intro">
+                Select a farm location below to view crop focus, irrigation setup, and sustainable practices.
+            </p>
+
+            <div class="farm-modal-grid">
+                <div class="modal-farm-card">
+                    <span class="modal-farm-area">120 Hectares</span>
+                    <h4>Lowland Jasmine Rice Estate</h4>
+                    <p><strong>Location:</strong> Siem Reap Valley</p>
+                    <p><strong>Focus:</strong> Organic Jasmine &amp; Red Rice with smart water-level control.</p>
+                    <a href="#contact" class="modal-farm-action" data-close-modal>Book a Visit ↗</a>
+                </div>
+
+                <div class="modal-farm-card">
+                    <span class="modal-farm-area">85 Hectares</span>
+                    <h4>Precision Drip &amp; Agroforestry Hub</h4>
+                    <p><strong>Location:</strong> Kralanh Green Belt</p>
+                    <p><strong>Focus:</strong> Leafy greens, herbs, automated drip lines, and tree buffers.</p>
+                    <a href="#sustainability" class="modal-farm-action" data-close-modal>View Sustainability ↗</a>
+                </div>
+
+                <div class="modal-farm-card">
+                    <span class="modal-farm-area">45 Hectares</span>
+                    <h4>Seed Nursery &amp; Harvest Center</h4>
+                    <p><strong>Location:</strong> Banteay Srei Foothills</p>
+                    <p><strong>Focus:</strong> Heirloom seedlings, farmer training, and clean drying silos.</p>
+                    <a href="#harvest-guide" class="modal-farm-action" data-close-modal>Harvest Guide ↗</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="team-modal-backdrop" id="teamModal" aria-hidden="true">
+        <div class="team-modal-box" role="dialog" aria-modal="true" aria-labelledby="teamModalTitle">
+            <div class="team-modal-header">
+                <div>
+                    <span class="team-modal-tag">PAULVANTE Team</span>
+                    <h3 id="teamModalTitle">OUR AGRICULTURAL TEAM (4)</h3>
+                </div>
+                <button type="button" class="team-modal-close" id="closeTeamModal" aria-label="Close team modal">
+                    ✕
+                </button>
+            </div>
+
+            <p class="team-modal-intro">
+                Meet our 4 core specialists leading sustainable farming, irrigation, soil care, and community support across Kralanh and Siem Reap.
+            </p>
+
+            <div class="team-modal-grid">
+                <article class="modal-team-card">
+                    <img src="person1.jpg" alt="Hol Lyminh">
+                    <span class="modal-team-role">Lead Agronomist</span>
+                    <h4>Hol Lyminh</h4>
+                    <p>Guides seasonal rice cultivation, crop rotation, and clean field standards.</p>
+                </article>
+
+                <article class="modal-team-card">
+                    <img src="team-2.jpg" alt="Dara Chan">
+                    <span class="modal-team-role">Irrigation Specialist</span>
+                    <h4>Dara Chan</h4>
+                    <p>Manages drip irrigation lines, water conservation, and moisture monitoring.</p>
+                </article>
+
+                <article class="modal-team-card">
+                    <img src="team-3.jpg" alt="Bopha Keo">
+                    <span class="modal-team-role">Soil &amp; Compost Lead</span>
+                    <h4>Bopha Keo</h4>
+                    <p>Develops organic farm compost and soil fertility plans for partner plots.</p>
+                </article>
+
+                <article class="modal-team-card">
+                    <img src="team-4.jpg" alt="Rithy Meas">
+                    <span class="modal-team-role">Farmer &amp; Harvest Coordinator</span>
+                    <h4>Rithy Meas</h4>
+                    <p>Supports local growers with training workshops and post-harvest grain quality.</p>
+                </article>
+            </div>
+
+            <div class="team-modal-footer">
+                <a href="#contact" class="btn-primary" id="teamContactBtn">Contact Our Team ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

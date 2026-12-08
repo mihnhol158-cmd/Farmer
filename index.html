@@ -3,6 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PAULVANTE - កសិកម្មនិរន្តរភាព នៅសៀមរាប កម្ពុជា / Sustainable agriculture in Siem Reap, Cambodia">
+    <meta name="keywords" content="PAULVANTE, sustainable agriculture, organic rice, Siem Reap, Cambodia, កសិកម្ម, ស្រូវ">
+    <meta name="author" content="PAULVANTE">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#104e06">
+    <!-- ប្តូរ https://www.example.com ទៅជា domain ពិតរបស់អ្នក -->
+    <link rel="canonical" href="https://www.example.com/">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23104e06'/%3E%3Ctext x='50' y='70' font-size='60' text-anchor='middle'%3E%F0%9F%8C%BE%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph (Facebook, Telegram) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="PAULVANTE">
+    <meta property="og:title" content="PAULVANTE - Sustainable Agriculture">
+    <meta property="og:description" content="Eco-friendly farming, organic products, and community support in Siem Reap, Cambodia.">
+    <meta property="og:url" content="https://www.example.com/">
+    <meta property="og:image" content="https://www.example.com/farmer.jpg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="km_KH">
+
+    <!-- Twitter card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PAULVANTE - Sustainable Agriculture">
+    <meta name="twitter:description" content="Eco-friendly farming, organic products, and community support in Siem Reap, Cambodia.">
+    <meta name="twitter:image" content="https://www.example.com/farmer.jpg">
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "PAULVANTE",
+        "url": "https://www.example.com/",
+        "logo": "https://www.example.com/farmer.jpg",
+        "email": "contact@paulvante.com",
+        "telephone": "+855 12 345 678",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Siem Reap",
+            "addressCountry": "KH"
+        }
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <title>PAULVANTE - Sustainable Agriculture</title>
 </head>
@@ -38,7 +85,7 @@
                     We empower farmers with eco-friendly methods, modern tools, and a shared
                     mission to nourish the planet, naturally and responsibly.
                 </p>
-                <button type="button" class="btn-primary" id="openFarmsModal" style="cursor: pointer; border: none;">
+                <button type="button" class="btn-primary" id="openFarmsModal">
                     Explore Our Farms ↗
                 </button>
             </div>
@@ -54,11 +101,11 @@
 
             <div class="grid-container">
                 <div class="grid-item">
-                    <img class="grid1__img" src="farmer1.jpg" alt="Image 1">
+                    <img class="grid1__img" src="unnamed.jpg" alt="Farmer working in the field" loading="lazy">
                 </div>
 
                 <div class="grid-item">
-                    <img class="grid1__img" src="farmer2.jpg" alt="Image 2">
+                    <img class="grid1__img" src="farmer2.jpg" alt="Farmer harvesting crops" loading="lazy">
                 </div>
 
                 <div class="customer">
@@ -84,6 +131,33 @@
         </div>
     </section>
 
+    <section class="video-section" id="video">
+        <div class="video-wrapper">
+            <div class="video-header">
+                <span class="video-tag">Watch Our Story</span>
+                <h2>SEE HOW WE GROW<br>THE FUTURE OF FARMING</h2>
+                <p>
+                    A short look inside our fields, from planting and smart irrigation to harvest day.
+                </p>
+            </div>
+
+            <div class="video-frame" id="videoFrame" data-youtube-id="kOS5RRrIyXc">
+                <img class="video-thumb"
+                     src="https://i.ytimg.com/vi/kOS5RRrIyXc/maxresdefault.jpg"
+                     onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/kOS5RRrIyXc/hqdefault.jpg';"
+                     alt="PAULVANTE video thumbnail" loading="lazy">
+                <button type="button" class="video-play-btn" id="videoPlayBtn" aria-label="Play video">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M8 5v14l11-7z" />
+                    </svg>
+                </button>
+            </div>
+            <p class="video-link">
+                <a href="https://youtu.be/kOS5RRrIyXc" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+            </p>
+        </div>
+    </section>
+
     <section class="tech-section" id="harvest-guide">
         <div class="tech-wrapper">
             <div class="tech-header">
@@ -95,7 +169,7 @@
 
             <div class="tech-grid">
                 <article class="tech-card">
-                    <img src="farmer3.jpg" alt="ការដាំដុះស្រូវតាមរដូវកាល">
+                    <img src="farmer3.jpg" alt="ការដាំដុះស្រូវតាមរដូវកាល" loading="lazy">
                     <h3>ការដាំដុះស្រូវតាមរដូវកាលលើវាលស្រែមាស</h3>
                     <p>
                         ធ្វើកសិកម្មស្របតាមរដូវកាល និងធម្មជាតិ ដើម្បីទទួលបានផលស្រូវល្អ និងធានាសន្តិសុខស្បៀងសម្រាប់សហគមន៍។
@@ -103,7 +177,7 @@
                 </article>
 
                 <article class="tech-card">
-                    <img src="farmer7.jpg" alt="ការប្រមូលផល និងរក្សាគុណភាពស្រូវ">
+                    <img src="farmer7.jpg" alt="ការប្រមូលផល និងរក្សាគុណភាពស្រូវ" loading="lazy">
                     <h3>ការប្រមូលផលទាន់ពេល និងការរក្សាគុណភាព</h3>
                     <p>
                         ការប្រមូលផល និងថែទាំគ្រាប់ស្រូវដោយប្រុងប្រយ័ត្ន ជួយកាត់បន្ថយការបាត់បង់ក្រោយប្រមូលផល និងបង្កើនគុណភាព។
@@ -111,7 +185,7 @@
                 </article>
 
                 <article class="tech-card">
-                    <img src="farmer5.jpg" alt="ការថែរក្សាជម្រាលភ្នំ និងវាលស្រែ">
+                    <img src="farmer5.jpg" alt="ការថែរក្សាជម្រាលភ្នំ និងវាលស្រែ" loading="lazy">
                     <h3>ការថែរក្សាដីស្រែ និងបរិស្ថានតំបន់ភ្នំ</h3>
                     <p>
                         ការប្រើប្រាស់ដីដោយមានតុល្យភាព ជួយរក្សាសំណើមដី ជីវៈចម្រុះ និងបរិស្ថានធម្មជាតិឱ្យនៅស្រស់បំព្រង។
@@ -119,7 +193,7 @@
                 </article>
 
                 <article class="tech-card">
-                    <img src="farmer6.jpg" alt="ជីវភាពកសិករ និងសហគមន៍ជនបទ">
+                    <img src="farmer6.jpg" alt="ជីវភាពកសិករ និងសហគមន៍ជនបទ" loading="lazy">
                     <h3>ជីវភាពកសិកម្មជនបទ និងសហគមន៍រឹងមាំ</h3>
                     <p>
                         គាំទ្រគ្រួសារកសិករនៅជនបទ តាមរយៈការធ្វើកសិកម្មដែលលើកកម្ពស់ជីវភាព និងគោរពធម្មជាតិ។
@@ -130,21 +204,15 @@
     </section>
 
     <section class="products-section" id="products">
-        <div class="products-wrapper">
-            <div class="products-header">
-                <div>
-                    <span class="products-tag">Our Products</span>
-                    <h2>NATURAL &amp; SUSTAINABLE<br>FARM PRODUCTS</h2>
-                </div>
-                <p>
-                    Freshly harvested crops and eco-friendly agricultural goods grown with care
-                    for quality, health, and sustainability.
-                </p>
-            </div>
-
-            <div class="products-grid">
+        <div class="product-filters" role="group" aria-label="Filter products by category">
+            <button type="button" class="filter-btn active" data-filter="all">All (6)</button>
+            <button type="button" class="filter-btn" data-filter="Grains">Grains</button>
+            <button type="button" class="filter-btn" data-filter="Fresh Produce">Fresh Produce</button>
+            <button type="button" class="filter-btn" data-filter="Soil & Compost">Soil &amp; Compost</button>                <button type="button" class="filter-btn" data-filter="Farm Supplies">Farm Supplies</button>
+        </div>
+        <div class="products-grid">
                 <div class="product-card">
-                    <img src="products1.jpg" alt="Jasmine & Organic Rice">
+                    <img src="products1.jpg" alt="Jasmine &amp; Organic Rice" loading="lazy">
                     <div class="product-body">
                         <span class="product-category">Grains</span>
                         <h3>Organic Jasmine Rice</h3>
@@ -157,7 +225,7 @@
                 </div>
 
                 <div class="product-card">
-                    <img src="products2.jpg" alt="Fresh Leafy Vegetables">
+                    <img src="products2.jpg" alt="Fresh Leafy Vegetables" loading="lazy">
                     <div class="product-body">
                         <span class="product-category">Fresh Produce</span>
                         <h3>Farm-Fresh Greens</h3>
@@ -170,7 +238,7 @@
                 </div>
 
                 <div class="product-card">
-                    <img src="products3.jpg" alt="Heirloom Seeds & Compost">
+                    <img src="products3.jpg" alt="Heirloom Seeds &amp; Compost" loading="lazy">
                     <div class="product-body">
                         <span class="product-category">Farm Supplies</span>
                         <h3>Organic Soil &amp; Seeds</h3>
@@ -181,8 +249,46 @@
                         </div>
                     </div>
                 </div>
+
+                <div class="product-card">
+                    <img src="Kralanh_Heirloom Red Rice.jpg" alt="Kralanh Heirloom Red Rice" loading="lazy">
+                    <div class="product-body">
+                        <span class="product-category">Grains</span>
+                        <h3>Kralanh Heirloom Red Rice</h3>
+                        <p>Whole-grain red rice from Kralanh paddies with rich fiber and nutty aroma.</p>
+                        <div class="product-footer">
+                            <span clss="product-price">$16.00 / 10kg</span>
+                            <a href="#contact" class="product-btn">Order ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="products5.jpg" alt="Natural Farm Compost" loading="lazy">
+                    <div class="product-body">
+                        <span class="product-category">Soil &amp; Compost</span>
+                        <h3>Natural Farm Compost</h3>
+                        <p>Slow-cured organic compost that improves moisture retention and soil microbes.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$9.50 / bag</span>
+                            <a href="#contact" class="product-btn">Order ↗</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="products6.jpg" alt="Organic Potting Soil Blend" loading="lazy">
+                    <div class="product-body">
+                        <span class="product-category">Farm Supplies</span>
+                        <h3>Organic Potting Soil Blend</h3>
+                        <p>Balanced potting mix tailored for seedlings, herbs, and container vegetables.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$8.00 / bag</span>
+                            <a href="#contact" class="product-btn">Order ↗</a>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
     </section>
 
     <section class="sustainability-section" id="sustainability">
@@ -255,7 +361,7 @@
             <div class="blog-grid">
                 <article class="blog-card">
                     <div class="blog-img-box">
-                        <img src="rice-morning.jpg" alt="Seasonal Rice Cultivation in Golden Fields">
+                        <img src="rice-morning.jpg" alt="Seasonal Rice Cultivation in Golden Fields" loading="lazy">
                         <span class="blog-category">Rice &amp; Field</span>
                     </div>
                     <div class="blog-body">
@@ -275,7 +381,7 @@
 
                 <article class="blog-card">
                     <div class="blog-img-box">
-                        <img src="farm-sunset-aerial.jpg" alt="Smart Irrigation and Biodiversity">
+                        <img src="farm-sunset-aerial.jpg" alt="Smart Irrigation and Biodiversity" loading="lazy">
                         <span class="blog-category">Sustainability</span>
                     </div>
                     <div class="blog-body">
@@ -295,7 +401,7 @@
 
                 <article class="blog-card">
                     <div class="blog-img-box">
-                        <img src="harvest-rice.jpg" alt="Careful Harvest and Post-Harvest Quality">
+                        <img src="harvest-rice.jpg" alt="Careful Harvest and Post-Harvest Quality" loading="lazy">
                         <span class="blog-category">Harvest Guide</span>
                     </div>
                     <div class="blog-body">
@@ -384,9 +490,24 @@
                         empowering local farming communities, and delivering fresh quality harvests.
                     </p>
                     <div class="footer-socials">
-                        <a href="#" aria-label="Facebook">FB</a>
-                        <a href="#" aria-label="Telegram">TG</a>
-                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Telegram" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
                     </div>
                 </div>
 
@@ -415,7 +536,7 @@
                     <h4>Stay Updated</h4>
                     <p>Subscribe for seasonal harvest updates and sustainable farming tips.</p>
                     <form class="newsletter-form" action="#" method="post">
-                        <input type="email" placeholder="Enter your email" required>
+                        <input type="email" placeholder="Enter your email" aria-label="Email address" required>
                         <button type="submit">Join ↗</button>
                     </form>
                 </div>
@@ -493,9 +614,9 @@
 
             <div class="team-modal-grid">
                 <article class="modal-team-card">
-                    <img src="team-1.jpg" alt="Sokha Vann">
+                    <img src="person1.jpg" alt="Hol Lyminh">
                     <span class="modal-team-role">Lead Agronomist</span>
-                    <h4>Sokha Vann</h4>
+                    <h4>Hol Lyminh</h4>
                     <p>Guides seasonal rice cultivation, crop rotation, and clean field standards.</p>
                 </article>
 
@@ -527,211 +648,6 @@
         </div>
     </div>
 
-    <script>
-        const openFarmsBtn = document.getElementById("openFarmsModal");
-        const closeFarmsBtn = document.getElementById("closeFarmsModal");
-        const farmsModal = document.getElementById("farmsModal");
-        const closeTriggers = document.querySelectorAll("[data-close-modal]");
-
-        function openModal() {
-            if (!farmsModal) return;
-            farmsModal.classList.add("is-open");
-            farmsModal.setAttribute("aria-hidden", "false");
-            document.body.style.overflow = "hidden";
-        }
-
-        function closeModal() {
-            if (!farmsModal) return;
-            farmsModal.classList.remove("is-open");
-            farmsModal.setAttribute("aria-hidden", "true");
-            document.body.style.overflow = "";
-        }
-
-        if (openFarmsBtn && farmsModal) {
-            openFarmsBtn.addEventListener("click", openModal);
-        }
-
-        if (closeFarmsBtn) {
-            closeFarmsBtn.addEventListener("click", closeModal);
-        }
-
-        if (farmsModal) {
-            farmsModal.addEventListener("click", (event) => {
-                if (event.target === farmsModal) {
-                    closeModal();
-                }
-            });
-        }
-
-        closeTriggers.forEach((link) => {
-            link.addEventListener("click", closeModal);
-        });
-
-        const menuToggle = document.getElementById("menuToggle");
-        const mainNav = document.getElementById("mainNav");
-
-        function setMenuState(isOpen) {
-            if (!menuToggle || !mainNav) return;
-            mainNav.classList.toggle("is-open", isOpen);
-            menuToggle.setAttribute("aria-expanded", String(isOpen));
-            menuToggle.textContent = isOpen ? "✕" : "☰";
-        }
-
-        if (menuToggle && mainNav) {
-            menuToggle.addEventListener("click", function (event) {
-                event.stopPropagation();
-                const isOpen = !mainNav.classList.contains("is-open");
-                setMenuState(isOpen);
-            });
-
-            mainNav.querySelectorAll("a").forEach((link) => {
-                link.addEventListener("click", () => setMenuState(false));
-            });
-
-            document.addEventListener("click", function (event) {
-                if (
-                    mainNav.classList.contains("is-open") &&
-                    !mainNav.contains(event.target) &&
-                    !menuToggle.contains(event.target)
-                ) {
-                    setMenuState(false);
-                }
-            });
-
-            window.addEventListener("resize", function () {
-                if (window.innerWidth > 768 && mainNav.classList.contains("is-open")) {
-                    setMenuState(false);
-                }
-            });
-        }
-
-        const openTeamBtn = document.getElementById("openTeamModal");
-        const closeTeamBtn = document.getElementById("closeTeamModal");
-        const teamModal = document.getElementById("teamModal");
-        const teamContactBtn = document.getElementById("teamContactBtn");
-
-        function openTeamModal() {
-            if (!teamModal) return;
-            teamModal.classList.add("is-open");
-            teamModal.setAttribute("aria-hidden", "false");
-            document.body.style.overflow = "hidden";
-        }
-
-        function closeTeamModal() {
-            if (!teamModal) return;
-            teamModal.classList.remove("is-open");
-            teamModal.setAttribute("aria-hidden", "true");
-            document.body.style.overflow = "";
-        }
-
-        if (openTeamBtn) {
-            openTeamBtn.addEventListener("click", function (event) {
-                event.preventDefault();
-                setMenuState(false);
-                openTeamModal();
-            });
-        }
-
-        if (closeTeamBtn) {
-            closeTeamBtn.addEventListener("click", closeTeamModal);
-        }
-
-        if (teamModal) {
-            teamModal.addEventListener("click", function (event) {
-                if (event.target === teamModal) {
-                    closeTeamModal();
-                }
-            });
-        }
-
-        if (teamContactBtn) {
-            teamContactBtn.addEventListener("click", closeTeamModal);
-        }
-
-        document.addEventListener("keydown", function (event) {
-            if (event.key === "Escape") {
-                setMenuState(false);
-                closeModal();
-                closeTeamModal();
-            }
-        });
-
-        const contactForm = document.querySelector(".contact-form");
-        if (contactForm) {
-            let contactStatus = contactForm.querySelector(".form-feedback");
-            if (!contactStatus) {
-                contactStatus = document.createElement("p");
-                contactStatus.className = "form-feedback";
-                contactStatus.setAttribute("role", "status");
-                contactStatus.setAttribute("aria-live", "polite");
-                contactForm.appendChild(contactStatus);
-            }
-
-            contactForm.addEventListener("submit", function (event) {
-                event.preventDefault();
-
-                const fullNameInput = contactForm.querySelector("#full-name");
-                const emailInput = contactForm.querySelector("#email-address");
-                const topicSelect = contactForm.querySelector("#inquiry-type");
-                const messageInput = contactForm.querySelector("#message");
-
-                const fullName = fullNameInput ? fullNameInput.value.trim() : "";
-                const email = emailInput ? emailInput.value.trim() : "";
-                const topicLabel = topicSelect && topicSelect.selectedOptions[0]
-                    ? topicSelect.selectedOptions[0].textContent.trim()
-                    : "General Inquiry";
-                const message = messageInput ? messageInput.value.trim() : "";
-
-                if (!fullName || !email || !message) {
-                    contactStatus.className = "form-feedback is-error";
-                    contactStatus.textContent = "សូមបំពេញ ឈ្មោះ អ៊ីមែល និងសារ ឱ្យបានគ្រប់គ្រាន់ជាមុនសិន។";
-                    return;
-                }
-
-                contactStatus.className = "form-feedback is-success";
-                contactStatus.textContent =
-                    "អរគុណ " + fullName + "! សាររបស់អ្នក (" + topicLabel + ") ត្រូវបានទទួលរួចរាល់។ យើងនឹងឆ្លើយតបទៅ " + email + " ឆាប់ៗនេះ។";
-
-                contactForm.reset();
-            });
-        }
-
-        const newsletterForm = document.querySelector(".newsletter-form");
-        if (newsletterForm) {
-            const footerNewsletterBox = newsletterForm.closest(".footer-newsletter") || newsletterForm.parentElement;
-            let newsletterStatus = footerNewsletterBox
-                ? footerNewsletterBox.querySelector(".newsletter-feedback")
-                : null;
-
-            if (!newsletterStatus && footerNewsletterBox) {
-                newsletterStatus = document.createElement("p");
-                newsletterStatus.className = "newsletter-feedback";
-                newsletterStatus.setAttribute("role", "status");
-                newsletterStatus.setAttribute("aria-live", "polite");
-                footerNewsletterBox.appendChild(newsletterStatus);
-            }
-
-            newsletterForm.addEventListener("submit", function (event) {
-                event.preventDefault();
-
-                const emailInput = newsletterForm.querySelector('input[type="email"]');
-                const subscriberEmail = emailInput ? emailInput.value.trim() : "";
-
-                if (!newsletterStatus) return;
-
-                if (!subscriberEmail) {
-                    newsletterStatus.className = "newsletter-feedback is-error";
-                    newsletterStatus.textContent = "សូមបញ្ចូលអាសយដ្ឋានអ៊ីមែលត្រឹមត្រូវ។";
-                    return;
-                }
-
-                newsletterStatus.className = "newsletter-feedback is-success";
-                newsletterStatus.textContent =
-                    "បានចុះឈ្មោះទទួលព័ត៌មានរដូវកាល PAULVANTE សម្រាប់ " + subscriberEmail + " ដោយជោគជ័យ!";
-
-                newsletterForm.reset();
-            });
-        }
-    </script>
+    <script src="main.js"></script>
 </body>
 </html>
